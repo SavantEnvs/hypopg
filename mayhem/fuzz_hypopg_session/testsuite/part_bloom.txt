@@ -1,0 +1,9 @@
+create CREATE INDEX ON pt (id)
+explain 14
+ddl 12
+explain 14
+create CREATE INDEX ON t1 USING bloom (id, n)
+explain 10
+ddl 13
+list
+explain 10

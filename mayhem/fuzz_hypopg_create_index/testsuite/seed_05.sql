@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX ON t_inc (a) INCLUDE (b)

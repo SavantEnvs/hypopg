@@ -1,0 +1,1 @@
+CREATE INDEX ON pt_1 (val)

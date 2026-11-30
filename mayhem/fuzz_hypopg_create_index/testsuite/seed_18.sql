@@ -1,0 +1,1 @@
+CREATE INDEX ON t1 (id) WHERE n > 3 AND f < 0.5
