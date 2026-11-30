@@ -1,0 +1,1 @@
+CREATE INDEX idx_named ON t1 (ts DESC, id)

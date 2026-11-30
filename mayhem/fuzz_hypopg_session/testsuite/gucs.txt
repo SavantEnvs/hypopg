@@ -1,0 +1,9 @@
+real_oids 1
+create CREATE INDEX ON t1 USING hash (val)
+explain 2
+enabled 0
+explain 2
+enabled 1
+ddl 5
+explain 2
+reset

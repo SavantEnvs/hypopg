@@ -1,0 +1,1 @@
+CREATE INDEX ON t1 (id); CREATE INDEX ON t_inc (a) INCLUDE (b, c); CREATE INDEX ON t1 USING hash (val)

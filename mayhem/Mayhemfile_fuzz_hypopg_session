@@ -1,0 +1,10 @@
+project: savantenvs/hypopg
+target: fuzz_hypopg_session
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hypopg_session/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/bin/fuzz_hypopg_session
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,1 @@
+CREATE INDEX ON t_inc (c) INCLUDE (a, b) WHERE b = 2

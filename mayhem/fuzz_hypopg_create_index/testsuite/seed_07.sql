@@ -1,0 +1,1 @@
+CREATE INDEX ON t1 USING brin (id, n) WITH (pages_per_range = 16)

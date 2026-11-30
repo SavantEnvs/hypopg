@@ -1,0 +1,10 @@
+hide 2
+hide 3
+hidden
+explain 0
+unhide_all
+hide_oid 1
+unhide_oid 0
+drop_oid 12345
+size_oid 1
+def_oid 0

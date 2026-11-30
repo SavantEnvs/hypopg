@@ -1,0 +1,1 @@
+CREATE INDEX ON t1 USING bloom (id, n) WITH (length = 80, col1 = 2)

@@ -1,0 +1,8 @@
+create CREATE INDEX ON t1 (val) WHERE val IS NULL; CREATE INDEX ON t1 (lower(val))
+explain 4
+explain 9
+ddl 4
+list
+ddl 10
+explain 11
+list

@@ -1,0 +1,1 @@
+CREATE INDEX ON public.t1 USING btree (id) INCLUDE (val, ts, n)

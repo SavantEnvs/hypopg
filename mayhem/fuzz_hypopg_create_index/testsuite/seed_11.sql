@@ -1,0 +1,1 @@
+CREATE INDEX ON t1 USING gist (p)

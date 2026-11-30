@@ -1,0 +1,10 @@
+create CREATE INDEX ON t_inc (a) INCLUDE (b, c)
+explain 11
+list
+hide 0
+explain 11
+hidden
+unhide 0
+ddl 1
+list
+explain 11
